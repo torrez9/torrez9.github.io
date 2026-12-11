@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jose Torrez | Full-Stack Developer &amp; Systems Engineer</title>
+  <meta name="description" content="Portafolio profesional de Jose Torrez — Full-Stack Developer, Systems Engineer, Laravel + Vue.js/Inertia.js Specialist &amp; DevOps Practitioner." />
+  <meta name="keywords" content="Jose Torrez, torrez9, Full-Stack Developer, Systems Engineering, Laravel, Vue.js, Inertia.js, DevOps, Nicaragua" />
+  <meta name="author" content="Jose Torrez" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Jose Torrez | Full-Stack Developer &amp; Systems Engineer" />
+  <meta property="og:description" content="Designing high-availability backend systems, reactive UI/UX interfaces, and automated cloud deployments." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://torrez9.github.io/" />
+  <meta property="og:image" content="assets/header.png" />
+
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="assets/header.svg" />
+
+  <!-- Google Fonts: Space Grotesk + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Subtle Binary Matrix Background Canvas -->
+  <canvas id="binaryCanvas" aria-hidden="true"></canvas>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-bracket">&lt;</span>torrez9<span class="brand-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+        <a href="#hero" class="nav-link active">Inicio</a>
+        <a href="#about" class="nav-link">Sobre Mí</a>
+        <a href="#stack" class="nav-link">Tech Stack</a>
+        <a href="#projects" class="nav-link">Proyectos</a>
+        <a href="#contact" class="nav-link">Contacto</a>
+        <a href="https://github.com/torrez9" target="_blank" rel="noopener noreferrer" class="nav-github">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <div class="status-pill">
+          <span class="pulse-dot"></span>
+          <span>Available for Projects &bull; Nicaragua</span>
+        </div>
+
+        <!-- Binary ASCII Header SVG -->
+        <div class="binary-hero-frame">
+          <img src="assets/header.svg" alt="Jose Torrez Binary ASCII Art" class="binary-hero-img" />
+        </div>
+
+        <h1 class="sr-only">Jose Torrez — Full-Stack Developer &amp; Systems Engineer</h1>
+
+        <div class="typing-wrapper">
+          <span class="terminal-prompt">~$</span>
+          <span id="typingText" class="typing-text"></span>
+          <span class="typing-cursor">|</span>
+        </div>
+
+        <p class="hero-subtitle">
+          Ingeniero en Sistemas enfocado en diseñar arquitecturas backend de alta disponibilidad,
+          interfaces reactivas con <strong>Laravel + Vue.js / Inertia.js</strong> y despliegues automatizados.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-code-branch"></i> Ver Proyectos
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-paper-plane"></i> Contactar
+          </a>
+          <a href="https://github.com/torrez9" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            <i class="fab fa-github"></i> Perfil GitHub
+          </a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-card">
+            <span class="metric-value">Full-Stack</span>
+            <span class="metric-label">Laravel &bull; Vue &bull; Inertia</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">DevOps</span>
+            <span class="metric-label">Docker &bull; CI/CD &bull; Cloud</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-value">Mobile &amp; Data</span>
+            <span class="metric-label">Kotlin &bull; Python &bull; .NET</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section (Terminal YAML) -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 01. PROFILE</span>
+          <h2 class="section-title">Sobre <span>Mí</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="terminal-window">
+            <div class="terminal-header">
+              <div class="terminal-dots">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="terminal-title">jose-torrez@systems-engineering: ~/profile.yaml</span>
+            </div>
+            <pre class="terminal-body"><code><span class="y-key">developer:</span>
+  <span class="y-key">name:</span> <span class="y-str">Jose Torrez</span>
+  <span class="y-key">title:</span> <span class="y-str">Full-Stack Developer &amp; DevOps Practitioner</span>
+  <span class="y-key">education:</span> <span class="y-str">Systems Engineering</span>
+  <span class="y-key">origin:</span> <span class="y-str">Nicaragua</span>
+  <span class="y-key">passions:</span>
+    - <span class="y-val">Designing high-availability backend systems</span>
+    - <span class="y-val">Crafting fluid, reactive UI/UX interfaces</span>
+    - <span class="y-val">Streamlining deployments with automated CI/CD</span>
+    - <span class="y-val">Troubleshooting complex hardware &amp; software challenges</span>
+
+<span class="y-key">current_focus:</span>
+  <span class="y-key">core:</span> <span class="y-arr">['Full-Stack Systems (Laravel + Vue.js/Inertia)', 'Mobile Apps (Kotlin)']</span>
+  <span class="y-key">infrastructure:</span> <span class="y-arr">['Docker Containerization', 'Cloud Deployment &amp; Monitoring']</span>
+  <span class="y-key">learning_horizon:</span> <span class="y-arr">['Advanced Microservices', 'AI Integrations', 'Data Pipelines']</span></code></pre>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <div class="highlight-icon"><i class="fas fa-server"></i></div>
+              <div>
+                <h3>Arquitectura Backend</h3>
+                <p>Sistemas escalables en producción con PHP/Laravel, Python/FastAPI, Node.js y APIs REST en C# .NET.</p>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon"><i class="fas fa-layer-group"></i></div>
+              <div>
+                <h3>Frontend Reactivo</h3>
+                <p>SPAs fluidas y modernas con Vue.js, Inertia.js, React, TypeScript, Tailwind CSS y Vite.</p>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <div class="highlight-icon"><i class="fas fa-infinity"></i></div>
+              <div>
+                <h3>DevOps &amp; Automatización</h3>
+                <p>Contenedores Docker, Nginx, Linux, AWS y pipelines de integración continua con GitHub Actions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 02. ECOSYSTEM</span>
+          <h2 class="section-title">Tech <span>Stack</span></h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3><i class="fas fa-terminal"></i> Backend &amp; Core</h3>
+            <div class="stack-badges">
+              <span>PHP</span><span>Laravel</span><span>Node.js</span><span>Python</span><span>FastAPI</span><span>C# / .NET</span><span>Kotlin</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3><i class="fas fa-palette"></i> Frontend &amp; UI</h3>
+            <div class="stack-badges">
+              <span>Vue.js</span><span>Inertia.js</span><span>React</span><span>JavaScript</span><span>TypeScript</span><span>Tailwind CSS</span><span>Bootstrap</span><span>Vite</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3><i class="fas fa-database"></i> Databases &amp; Cache</h3>
+            <div class="stack-badges">
+              <span>MySQL</span><span>PostgreSQL</span><span>SQL Server</span><span>Redis</span><span>MongoDB</span><span>SQLite</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3><i class="fas fa-cloud"></i> DevOps &amp; Cloud</h3>
+            <div class="stack-badges">
+              <span>Docker</span><span>AWS</span><span>Nginx</span><span>Linux</span><span>Bash</span><span>GitHub Actions</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skillicons-showcase">
+          <img src="https://skillicons.dev/icons?i=php,laravel,vue,react,ts,tailwind,nodejs,python,fastapi,kotlin,cs,mysql,postgres,redis,docker,aws,nginx,linux,githubactions,git&amp;theme=dark&amp;perline=10" alt="Tech Stack Icons" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// 03. WORK</span>
+          <h2 class="section-title">Proyectos <span>Destacados</span></h2>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="data">Data &amp; IA</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-status status-prod">Production</span>
+              <a href="https://github.com/torrez9" target="_blank" rel="noopener noreferrer" aria-label="Ver en GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>MasterCredit SA</h3>
+            <p>Sistema integral de gestión de préstamos, pagos, contabilidad y tablas de amortización.</p>
+            <div class="project-tags">
+              <span>Laravel</span><span>Vue.js</span><span>MySQL</span><span>Tailwind</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-status status-prod">Production</span>
+              <a href="https://github.com/torrez9" target="_blank" rel="noopener noreferrer" aria-label="Ver en GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>FarmaciaHarold</h3>
+            <p>Plataforma administrativa de farmacia, punto de venta (POS), control de inventario y facturación.</p>
+            <div class="project-tags">
+              <span>Laravel</span><span>Inertia.js</span><span>MySQL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-status status-active">Active</span>
+              <a href="https://github.com/torrez9/LacteosFlores" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio LacteosFlores"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>LacteosFlores &amp; Auditoría</h3>
+            <p>Sistema web empresarial con módulos de auditoría, control operativo y reportes administrativos.</p>
+            <div class="project-tags">
+              <span>Laravel</span><span>Blade</span><span>MySQL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="mobile">
+            <div class="project-top">
+              <span class="project-status status-active">Active</span>
+              <a href="https://github.com/torrez9/RecordatorioApp" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio RecordatorioApp"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>RecordatorioApp</h3>
+            <p>Aplicación móvil Android con notificaciones inteligentes en tiempo real, programación y recordatorios.</p>
+            <div class="project-tags">
+              <span>Kotlin</span><span>Android</span><span>SQLite</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-status status-active">Active</span>
+              <a href="https://github.com/torrez9/Sistema-de-Tickets" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio Sistema-de-Tickets"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>Sistema de Tickets</h3>
+            <p>Plataforma de soporte técnico con seguimiento de estados, prioridades y flujos de resolución.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Laravel</span><span>MySQL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="data">
+            <div class="project-top">
+              <span class="project-status status-done">Completed</span>
+              <a href="https://github.com/torrez9/FerreteriaIA" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio FerreteriaIA"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>FerreteriaIA</h3>
+            <p>Control de inventario ferretero, generador de cotizaciones y gestión inteligente de proveedores.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Laravel</span><span>IA</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="data">
+            <div class="project-top">
+              <span class="project-status status-active">Active</span>
+              <a href="https://github.com/torrez9/Streamlit-Cloud" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio Streamlit-Cloud"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>Streamlit-Cloud</h3>
+            <p>Aplicación analítica en la nube para exploración interactiva de datos y visualización de métricas.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Streamlit</span><span>Pandas</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-status status-done">Completed</span>
+              <a href="https://github.com/torrez9/WebApi-CellMaster" target="_blank" rel="noopener noreferrer" aria-label="Ver repositorio WebApi-CellMaster"><i class="fab fa-github"></i></a>
+            </div>
+            <h3>WebApi-CellMaster</h3>
+            <p>API REST robusta en C# .NET para gestión comercial, reportes y operaciones de clientes.</p>
+            <div class="project-tags">
+              <span>C#</span><span>.NET Core</span><span>REST API</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-container">
+        <div class="section-header">
+          <span class="section-tag">// 04. CONNECT</span>
+          <h2 class="section-title">Trabajemos <span>Juntos</span></h2>
+          <p class="section-desc">¿Tienes un proyecto o idea de software? Escríbeme y conversemos sobre la arquitectura ideal.</p>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card">
+            <i class="fas fa-envelope contact-icon"></i>
+            <h3>Email Directo</h3>
+            <p>darwincarballo82@gmail.com</p>
+            <div class="contact-btns">
+              <a href="mailto:darwincarballo82@gmail.com" class="btn btn-primary btn-sm">Enviar Correo</a>
+              <button type="button" class="btn btn-ghost btn-sm" id="copyEmailBtn" data-email="darwincarballo82@gmail.com">
+                <i class="fas fa-copy"></i> Copiar
+              </button>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <i class="fab fa-github contact-icon"></i>
+            <h3>GitHub</h3>
+            <p>github.com/torrez9</p>
+            <a href="https://github.com/torrez9" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver Repositorios</a>
+          </div>
+
+          <div class="contact-card">
+            <i class="fab fa-linkedin contact-icon"></i>
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/torrez9</p>
+            <a href="https://linkedin.com/in/torrez9" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Conectar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Jose Torrez &mdash; Systems Engineering.</p>
+      <p class="footer-mono">Built with clean code &amp; binary precision.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
